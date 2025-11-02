@@ -1,0 +1,6 @@
+services:
+  app:
+    build: .
+    ports:
+      - "60001:60001"
+    restart: unless-stopped
